@@ -1,0 +1,2 @@
+bash examples/qwen2_5_vl_7b_ts_grpo.sh
+bash examples/qwen2_5_vl_7b_ts_grpo_2.sh
